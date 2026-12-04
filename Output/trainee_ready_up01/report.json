@@ -1,0 +1,262 @@
+{
+  "video": "trainee_ready_up01",
+  "role": "trainee",
+  "exercise": "ready",
+  "fps": 30.0,
+  "n_frames": 76,
+  "duration_s": 2.533333333333333,
+  "quality": {
+    "legacy_valid_pct": 100.0,
+    "feature_valid_pct": {
+      "knee_mean": 100.0,
+      "hip_mean": 100.0,
+      "elbow_mean": 100.0,
+      "shoulder_mean": 100.0,
+      "trunk_lean": 100.0,
+      "stance_ratio": 100.0
+    },
+    "feature_substituted_pct": {
+      "knee_mean": 0.0,
+      "hip_mean": 0.0,
+      "elbow_mean": 0.0,
+      "shoulder_mean": 0.0,
+      "trunk_lean": 0.0,
+      "stance_ratio": 0.0
+    },
+    "joint_valid_pct": {
+      "left_shoulder": 100.0,
+      "right_shoulder": 100.0,
+      "left_elbow": 100.0,
+      "right_elbow": 100.0,
+      "left_wrist": 100.0,
+      "right_wrist": 100.0,
+      "left_hip": 100.0,
+      "right_hip": 100.0,
+      "left_knee": 100.0,
+      "right_knee": 100.0,
+      "left_ankle": 100.0,
+      "right_ankle": 100.0
+    },
+    "view_yaw_deg": 23.6,
+    "interpolated_frames": {}
+  },
+  "segmentation": {
+    "episodes": [
+      [
+        21,
+        43,
+        0.77
+      ]
+    ],
+    "state_pct": {
+      "INVALID": 0.0,
+      "MOVING": 40.8,
+      "SETTLING": 28.9,
+      "READY": 30.3
+    },
+    "scored_seconds": 0.77
+  },
+  "reference": {
+    "built_from": [
+      "coach_ready_01",
+      "coach_ready_04"
+    ],
+    "n_videos": 2,
+    "in_sample": false
+  },
+  "status": "SCORED",
+  "score": {
+    "overall": 44.07313483163395,
+    "grade": "Chưa đạt",
+    "units": [
+      {
+        "id": "R1",
+        "frames": [
+          21,
+          43
+        ],
+        "duration_s": 0.7666666666666667,
+        "score": 44.07313483163395,
+        "raw_score": 44.07313483163395,
+        "critical": [
+          "knee_mean",
+          "trunk_lean"
+        ],
+        "weight_sum": 4.450349240847256,
+        "features": [
+          {
+            "feature": "knee_mean",
+            "label": "Góc gối (TB hai bên)",
+            "unit": "°",
+            "level": "PRIMARY",
+            "center": 125.89997426935804,
+            "tol": 12.0,
+            "value": 162.67983972563042,
+            "dev": 36.779865456272375,
+            "score": 0.0,
+            "weight": 0.9927296742149021,
+            "rel": 0.9927296742149021,
+            "coverage": 1.0,
+            "substituted": 0.0,
+            "status": "HIGH"
+          },
+          {
+            "feature": "hip_mean",
+            "label": "Góc hông (thân–đùi)",
+            "unit": "°",
+            "level": "SECONDARY",
+            "center": 116.51896814048803,
+            "tol": 15.0,
+            "value": 164.86485619871803,
+            "dev": 48.34588805823,
+            "score": 0.0,
+            "weight": 0.496611845234166,
+            "rel": 0.993223690468332,
+            "coverage": 1.0,
+            "substituted": 0.0,
+            "status": "HIGH"
+          },
+          {
+            "feature": "elbow_mean",
+            "label": "Góc khuỷu tay",
+            "unit": "°",
+            "level": "SECONDARY",
+            "center": 135.41397456839502,
+            "tol": 18.0,
+            "value": 133.1771219329301,
+            "dev": -2.2368526354649134,
+            "score": 100.0,
+            "weight": 0.48213218022947724,
+            "rel": 0.9642643604589545,
+            "coverage": 1.0,
+            "substituted": 0.0,
+            "status": "OK"
+          },
+          {
+            "feature": "shoulder_mean",
+            "label": "Góc nâng tay (vai)",
+            "unit": "°",
+            "level": "SECONDARY",
+            "center": 71.8529981306117,
+            "tol": 18.0,
+            "value": 70.45699731515901,
+            "dev": -1.3960008154526804,
+            "score": 100.0,
+            "weight": 0.4861985846706059,
+            "rel": 0.9723971693412118,
+            "coverage": 1.0,
+            "substituted": 0.0,
+            "status": "OK"
+          },
+          {
+            "feature": "trunk_lean",
+            "label": "Độ nghiêng thân",
+            "unit": "°",
+            "level": "PRIMARY",
+            "center": 32.077497430144724,
+            "tol": 9.0,
+            "value": 9.447557932180782,
+            "dev": -22.629939497963942,
+            "score": 0.0,
+            "weight": 0.9995993000009785,
+            "rel": 0.9995993000009785,
+            "coverage": 1.0,
+            "substituted": 0.0,
+            "status": "LOW"
+          },
+          {
+            "feature": "stance_ratio",
+            "label": "Độ rộng chân / vai",
+            "unit": "x",
+            "level": "PRIMARY",
+            "center": 1.6960023768321462,
+            "tol": 0.42836494263537334,
+            "value": 1.3141134288246124,
+            "dev": -0.3818889480075338,
+            "score": 100.0,
+            "weight": 0.9930776564971261,
+            "rel": 0.9930776564971261,
+            "coverage": 1.0,
+            "substituted": 0.0,
+            "status": "OK"
+          }
+        ]
+      }
+    ],
+    "scored_seconds": 0.7666666666666667,
+    "errors": [
+      {
+        "where": "Tư thế sẵn sàng",
+        "feature": "trunk_lean",
+        "label": "Độ nghiêng thân",
+        "unit": "°",
+        "value": 9.447557932180782,
+        "center": 32.077497430144724,
+        "tol": 9.0,
+        "dev": -22.629939497963942,
+        "direction": "thấp hơn chuẩn",
+        "score": 0.0,
+        "lost_points": 22.461142843042925,
+        "potential_gain": 22.461142843042925,
+        "advice": "Thân còn thẳng hơn chuẩn 23°: đổ nhẹ ra trước.",
+        "n_units": 1,
+        "severity": "nặng",
+        "kind": "LỖI CƠ BẢN"
+      },
+      {
+        "where": "Tư thế sẵn sàng",
+        "feature": "knee_mean",
+        "label": "Góc gối (TB hai bên)",
+        "unit": "°",
+        "value": 162.67983972563042,
+        "center": 125.89997426935804,
+        "tol": 12.0,
+        "dev": 36.779865456272375,
+        "direction": "cao hơn chuẩn",
+        "score": 0.0,
+        "lost_points": 22.306781344331228,
+        "potential_gain": 22.306781344331228,
+        "advice": "Gối đang duỗi hơn chuẩn khoảng 37°: hạ trọng tâm, gập gối thêm.",
+        "n_units": 1,
+        "severity": "nặng",
+        "kind": "LỖI CƠ BẢN"
+      },
+      {
+        "where": "Tư thế sẵn sàng",
+        "feature": "hip_mean",
+        "label": "Góc hông (thân–đùi)",
+        "unit": "°",
+        "value": 164.86485619871803,
+        "center": 116.51896814048803,
+        "tol": 15.0,
+        "dev": 48.34588805823,
+        "direction": "cao hơn chuẩn",
+        "score": 0.0,
+        "lost_points": 11.158940980991892,
+        "potential_gain": 11.158940980991892,
+        "advice": "Thân đang quá thẳng so với đùi (lệch 48°): gập hông, đổ người ra trước thêm.",
+        "n_units": 1,
+        "severity": "nặng",
+        "kind": "LỖI CƠ BẢN"
+      }
+    ]
+  },
+  "warnings": [
+    "Chuẩn HLV chỉ dựng từ 2 video: dung sai đang dựa vào mức tối thiểu trong cấu hình, nên điểm mang tính tham khảo.",
+    "Đoạn R1: góc quan trọng lệch rất xa chuẩn (góc gối, độ nghiêng thân) nên điểm bị giới hạn tối đa 69."
+  ],
+  "annotation_used": false,
+  "video_qc": {
+    "error": "OpenCV(5.0.0) D:\\a\\opencv-python\\opencv-python\\opencv\\modules\\core\\src\\alloc.cpp:73: error: (-4:Insufficient memory) Failed to allocate 1637760 bytes in function 'cv::OutOfMemoryError'\n"
+  },
+  "files": {
+    "report_json": "report.json",
+    "report_html": "report.html",
+    "dashboard": "dashboard.png",
+    "angles_timeline": "angles_timeline.png",
+    "quality": "quality.png",
+    "angles_csv": "angles.csv",
+    "pose_csv": "pose.csv",
+    "overlay": "overlay.mp4"
+  }
+}
